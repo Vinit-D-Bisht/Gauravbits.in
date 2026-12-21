@@ -139,10 +139,10 @@ export default function Projects() {
                     animate={{ opacity: 1, y: 0 }}
                     exit={{ opacity: 0, y: 30 }}
                     transition={{ duration: 0.5, ease: "easeOut" }}
-                    className={`block text-center text-[clamp(2rem,6vw,5rem)] text-white/95 sm:absolute sm:-top-21 sm:left-[35%] lg:left-[-5%] sm:mb-0 font-bangers italic font-semibold ${
+                    className={`block text-center text-[clamp(2rem,6vw,5rem)] text-white/95 sm:absolute sm:-top-28 sm:left-[35%] lg:left-[-5%] sm:mb-0 font-bangers italic font-semibold ${
                       isMobile ? "-mt-25" : ""
                     }`}
-                    style={{ zIndex: 5, textAlign: isMobile ? "center" : "left" }}
+                    style={{ zIndex: 20, textAlign: isMobile ? "center" : "left" }}
                   >
                     {project.title}
                   </MH3>
